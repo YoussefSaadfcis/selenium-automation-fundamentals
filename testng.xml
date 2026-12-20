@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="TestNG Suite 1.1" verbose="1" parallel="tests" thread-count="2">
+
+    <test name="TestNG Class">
+
+        <classes>
+            <class name="testng.dependency">
+                <methods>
+                    <include name="test2"/>
+                    <include name="test1"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="TestNG Pakage">
+
+        <!--        <packages>-->
+        <!--            <package name="testng"></package>-->
+        <!--        </packages>-->
+
+    </test>
+
+</suite>
