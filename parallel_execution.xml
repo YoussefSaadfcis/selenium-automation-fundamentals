@@ -1,0 +1,29 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="suit parallelized" parallel="tests" thread-count="2">
+
+    <test name="Valid Login Test">
+        <parameter name="username" value="tomsmith"/>
+        <parameter name="password" value="SuperSecretPassword!"/>
+        <classes>
+            <class name="testng.parallel_execution_testng">
+                <methods>
+                    <include name="validLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Invalid Login Test">
+        <parameter name="username" value="invalid_user"/>
+        <parameter name="password" value="SuperSecretPassword!"/>
+        <classes>
+            <class name="testng.parallel_execution_testng">
+                <methods>
+                    <include name="inValidLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
