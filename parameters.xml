@@ -1,7 +1,9 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
 
 <suite name="parameters suit">
-
+    <listeners>
+        <listener class-name="custom_listener.TestNG_listeners"></listener>
+    </listeners>
     <test name="Parameters test">
         <classes>
             <class name="testng.parameters">
